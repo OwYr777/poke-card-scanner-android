@@ -1,0 +1,6 @@
+Erster Store-Release:
+- Live-Kartenscan mit OCR
+- Preisanzeige in EUR/USD
+- Holo/Shiny-Analyse
+- Karten-Index mit Kategorien und Sortierung
+- Support fuer Pokemon-, Trainer- und Energie-Karten

@@ -1,0 +1,28 @@
+Dein smarter Pokemon Card Scanner fuer schnelle, saubere Card-Checks.
+
+Einfach Karte scannen und sofort die wichtigsten Infos sehen:
+- Kartenname, Nummer, Set, Serie und Jahr
+- Kartentyp (Basis, Phase 1/2, EX, GX, V, VMAX, VSTAR usw.)
+- Holo/Shiny-Erkennung mit visueller KI-Analyse
+- Live-Preise in EUR und USD (wenn Marktdaten verfuegbar)
+- Online-Kartenbild als Preview
+
+Mehr als nur Scannen:
+- Karten-Index mit Kategorien (Pokemon, Trainer, Energie, Andere)
+- Klar sortierte Sammlung fuer schnellen Ueberblick
+- Karten aus dem Index direkt entfernen
+- Multi-Language OCR fuer unterschiedliche Kartensprachen
+
+Fokus der App:
+- schnell
+- modern
+- alltagstauglich auf dem Handy
+
+Preis:
+Diese App ist kostenlos nutzbar.
+
+Hinweis:
+Preise und Marktdaten koennen je nach Karte und Datenquelle variieren.
+
+Updates & Community:
+IG: OwYr7
